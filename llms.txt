@@ -1,0 +1,13 @@
+# Closure phase on a ring of telescopes
+
+A pilot and adaptive single-photon Fourier readout attain the exact limiting minimax cosine score exp(−1/(2c(1−√(1−4v²)))) for an m-site ring at n/m²→c with fixed nearest-neighbor visibility 0<v<1/2 in one stable window.
+
+Read README.md for the physical question. The proof follows this order.
+
+science/result.md — Model and minimax law
+science/receiver.md — Pilot calibration and Fourier detection
+science/converse.md — A commuting upper bound
+
+The idealized source gives independent single photons in one stable window. Interference across every site is available. More general spatial coherence, changing atmospheric phases, transfer losses and optical hardware costs remain outside the result.
+
+Use learning/README.md for the background and the 30-step route, references/README.md for prior results and verification/README.md for the checks. Run python3 verification/check.py at the repository root.
