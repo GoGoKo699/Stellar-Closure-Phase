@@ -6,6 +6,8 @@ A pilot and adaptive single-photon Fourier readout attain the exact limiting min
 2. [Pilot calibration and Fourier detection](receiver.md)
 3. [A commuting upper bound](converse.md)
 
-The idealized source gives independent single photons in one stable window. Interference across every site is available. More general spatial coherence, changing atmospheric phases, transfer losses and optical hardware costs remain outside the result.
+This large-ring limit assumes one stable window with independent photons. Both models here allow ideal interference across the array and omit transfer losses and hardware costs.
+
+For a fixed ring across many independent windows, [Reading a ring through changing phases](affine.md) gives the affine model, the shortest schedules, a receiver and matching window bounds.
 
 [Overview](../README.md) · [30 milestones](../learning/README.md) · [References](../references/README.md) · [Finite checks](../verification/README.md)
