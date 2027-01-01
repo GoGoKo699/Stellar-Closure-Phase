@@ -8,6 +8,8 @@ science/result.md — Model and minimax law
 science/receiver.md — Pilot calibration and Fourier detection
 science/converse.md — A commuting upper bound
 
-The idealized source gives independent single photons in one stable window. Interference across every site is available. More general spatial coherence, changing atmospheric phases, transfer losses and optical hardware costs remain outside the result.
+This large-ring limit assumes one stable window with independent photons. Both models here allow ideal interference across the array and omit transfer losses and hardware costs.
 
 Use learning/README.md for the background and the 30-step route, references/README.md for prior results and verification/README.md for the checks. Run python3 verification/check.py at the repository root.
+
+For fresh affine drift at fixed ring size see science/affine.md. Distinguish minimum occupancy from consecutive length and count all windows. Run python3 verification/check_affine.py to check both harmonics and the complex score normalization.
